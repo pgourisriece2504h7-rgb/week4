@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<head>
+<title>Contact Form</title>
+<style>
+
+body{
+	font-family: Arial;
+}
+
+#output {
+	display:none;
+	margin-top: 20px;
+	background: #f0f0f0;
+	padding : 10px;
+}
+
+</style>
+
+</head>
+
+
+<body>
+	<h2>Contact Us</h2>
+	<form onsubmit="showDetails(event)">
+	Name : <input type= "text" id = "name"><br><br>
+	Email : <input type= "email" id = "email"><br><br>
+	Message : <input type= "message" id = "message"></textarea><br><br>
+	<button type ="submit">Submit</button>
+	</form>
+
+<button onclick = "toggleDetails()">Show/Hide Details</button>
+
+<div id = "output"></div>
+<script>
+	function showDetails(event){
+	event.preventDefault();
+
+	let name = document.getElementById("name").value;
+	let email = document.getElementById("email").value;
+	let message = document.getElementById("message").value;
+	
+	document.getElementById("output").innerHTML = 
+	"<h3>User Details</h3>" +
+	"Name: " +name + "<br>" +
+	"Email: " +email + "<br>"+
+	"Message: " +message ;
+
+	document.getElementByID("output").style.display = "block";
+}
+
+function toggleDetails (){
+	let x = document.getElementById("output");
+
+	if (getComputedStyle(x).display==="none"){
+	x.style.display = "block";
+	} else {
+	x.style.display = "none";
+	}
+}
+</script>
+</body>
+</html>
+
+ 
+
+

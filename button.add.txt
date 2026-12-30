@@ -1,0 +1,11 @@
+#!doctype html>
+<title>counter</title>
+<style>
+button {
+background: #00766c;
+color: white;
+padding:10px 20px;
+}
+</style>
+<p id="score">o</p>
+<button id="add">Add 1</button>
